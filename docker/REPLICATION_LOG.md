@@ -9,7 +9,7 @@ languages: Python
 ros: "ROS 1 (spine_ros node, not run); the core package needs no ROS"
 upstream_docker: none
 replication_files: Dockerfile, .dockerignore, docker/run_demo.sh, docker/offline_checks.py, docker/closed_loop.py, docker/river_graphs.py, docker/suggested_fixes.patch
-base_image: python:3.10-slim-bookworm (optional target llm: + Ollama binary from ollama/ollama:0.13.5)
+base_image: "python:3.10-slim-bookworm (optional target llm: + Ollama binary from ollama/ollama:0.13.5)"
 gpu_required: optional
 data: "none shipped (no maps, scenes or LLM transcripts); graph of the paper's Example III.1 written by hand from the text; stand-in LLM qwen2.5-coder:7b (4.7 GB)"
 demo: "plan validator, graph simulator and frontier search checked against the paper without an LLM; then Example III.1 in closed loop and upstream test_spine.py with a local LLM standing in for GPT-4"
